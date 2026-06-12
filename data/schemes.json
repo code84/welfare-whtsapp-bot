@@ -1,0 +1,137 @@
+[
+  {
+    "scheme_id": "SCH001",
+    "name_en": "PM-KISAN Samman Nidhi",
+    "name_hi": "पीएम-किसान सम्मान निधि",
+    "description_en": "Provides ₹6,000 per year to landholding farmer families.",
+    "description_hi": "भूमिधारक किसान परिवारों को प्रति वर्ष ₹6,000 प्रदान करता है।",
+    "eligibility_parameters": {
+      "owns_land": true,
+      "is_govt_employee": false,
+      "is_income_tax_payer": false
+    },
+    "documents_required_en": ["Aadhaar Card", "Bank Passbook with IFSC", "Land Records (Khatauni)"],
+    "documents_required_hi": ["आधार कार्ड", "बैंक पासबुक", "भूमि के दस्तावेज (खतौनी)"]
+  },
+  {
+    "scheme_id": "SCH002",
+    "name_en": "Ayushman Bharat (PM-JAY)",
+    "name_hi": "आयुष्मान भारत (PM-JAY)",
+    "description_en": "Provides health cover of ₹5 lakh per family per year for secondary and tertiary care.",
+    "description_hi": "माध्यमिक और तृतीयक देखभाल के लिए प्रति परिवार प्रति वर्ष ₹5 लाख का स्वास्थ्य कवर प्रदान करता है।",
+    "eligibility_parameters": {
+      "is_bpl_or_secc_listed": true,
+      "is_govt_employee": false
+    },
+    "documents_required_en": ["Aadhaar Card", "Ration Card / Family ID", "PM-JAY Letter / SECC Name Slip"],
+    "documents_required_hi": ["आधार कार्ड", "राशन कार्ड / परिवार पहचान पत्र", "PM-JAY पत्र / SECC नाम पर्ची"]
+  },
+  {
+    "scheme_id": "SCH003",
+    "name_en": "Pradhan Mantri Awas Yojana (PMAY - Gramin/Urban)",
+    "name_hi": "प्रधानमंत्री आवास योजना (PMAY)",
+    "description_en": "Provides financial assistance to the urban/rural poor to construct or buy a pucca house.",
+    "description_hi": "पक्का घर बनाने या खरीदने के लिए शहरी/ग्रामीण गरीबों को वित्तीय सहायता प्रदान करता है।",
+    "eligibility_parameters": {
+      "owns_pucca_house": false,
+      "max_family_income": 300000
+    },
+    "documents_required_en": ["Aadhaar Card", "Income Certificate", "Bank Account Details", "Land Documents (if constructing)"],
+    "documents_required_hi": ["आधार कार्ड", "आय प्रमाण पत्र", "बैंक खाता विवरण", "भूमि के दस्तावेज (यदि निर्माण कर रहे हैं)"]
+  },
+  {
+    "scheme_id": "SCH004",
+    "name_en": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "name_hi": "मनरेगा (MGNREGA)",
+    "description_en": "Guarantees 100 days of wage employment in a financial year to a rural household.",
+    "description_hi": "ग्रामीण परिवार को एक वित्तीय वर्ष में 100 दिनों के मजदूरी रोजगार की गारंटी देता है।",
+    "eligibility_parameters": {
+      "is_rural_resident": true,
+      "min_age": 18,
+      "willing_to_do_unskilled_manual_work": true
+    },
+    "documents_required_en": ["Aadhaar Card", "Gram Panchayat Application", "Bank/Post Office Account Details", "Passport Size Photo"],
+    "documents_required_hi": ["आधार कार्ड", "ग्राम पंचायत आवेदन", "बैंक/डाकघर खाता विवरण", "पासपोर्ट साइज फोटो"]
+  },
+  {
+    "scheme_id": "SCH005",
+    "name_en": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "name_hi": "प्रधानमंत्री उज्ज्वला योजना (PMUY)",
+    "description_en": "Provides clean cooking fuel (LPG connections) to women from BPL households.",
+    "description_hi": "BPL परिवारों की महिलाओं को स्वच्छ खाना पकाने का ईंधन (LPG कनेक्शन) प्रदान करता है।",
+    "eligibility_parameters": {
+      "gender": "Female",
+      "min_age": 18,
+      "has_existing_lpg_connection": false,
+      "is_bpl_or_specific_category": true
+    },
+    "documents_required_en": ["Aadhaar Card", "BPL Ration Card", "Bank Account Details", "Passport Size Photo"],
+    "documents_required_hi": ["आधार कार्ड", "BPL राशन कार्ड", "बैंक खाता विवरण", "पासपोर्ट साइज फोटो"]
+  },
+  {
+    "scheme_id": "SCH006",
+    "name_en": "Sukanya Samriddhi Yojana",
+    "name_hi": "सुकन्या समृद्धि योजना",
+    "description_en": "A small deposit scheme for the girl child to build a fund for her education and marriage expenses.",
+    "description_hi": "बालिका की शिक्षा और शादी के खर्चों के लिए फंड बनाने की एक छोटी जमा योजना।",
+    "eligibility_parameters": {
+      "has_girl_child": true,
+      "girl_max_age": 10
+    },
+    "documents_required_en": ["Girl Child Birth Certificate", "Parent/Guardian Aadhaar Card", "Parent/Guardian PAN Card", "Utility Bill (Address Proof)"],
+    "documents_required_hi": ["बालिका का जन्म प्रमाण पत्र", "माता-पिता/अभिभावक का आधार कार्ड", "माता-पिता/अभिभावक का पैन कार्ड", "उपयोगिता बिल (पते का प्रमाण)"]
+  },
+  {
+    "scheme_id": "SCH007",
+    "name_en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "name_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+    "description_en": "Life insurance scheme renewable year to year offering ₹2 lakh coverage for death due to any reason.",
+    "description_hi": "किसी भी कारण से मृत्यु के लिए ₹2 लाख का कवरेज देने वाली जीवन बीमा योजना।",
+    "eligibility_parameters": {
+      "min_age": 18,
+      "max_age": 50,
+      "has_bank_account": true
+    },
+    "documents_required_en": ["Aadhaar Card", "Bank Account Passbook", "Auto-debit Consent Form"],
+    "documents_required_hi": ["आधार कार्ड", "बैंक खाता पासबुक", "ऑटो-डेबिट सहमति फॉर्म"]
+  },
+  {
+    "scheme_id": "SCH008",
+    "name_en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "name_hi": "प्रधानमंत्री सुरक्षा बीमा योजना",
+    "description_en": "Accident insurance scheme offering ₹2 lakh coverage for accidental death and full disability.",
+    "description_hi": "दुर्घटना में मृत्यु और पूर्ण विकलांगता के लिए ₹2 लाख का कवरेज देने वाली दुर्घटना बीमा योजना।",
+    "eligibility_parameters": {
+      "min_age": 18,
+      "max_age": 70,
+      "has_bank_account": true
+    },
+    "documents_required_en": ["Aadhaar Card", "Bank Account Passbook", "Auto-debit Consent Form"],
+    "documents_required_hi": ["आधार कार्ड", "बैंक खाता पासबुक", "ऑटो-डेबिट सहमति फॉर्म"]
+  },
+  {
+    "scheme_id": "SCH009",
+    "name_en": "National Scholarship Portal (Pre/Post Matric)",
+    "name_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)",
+    "description_en": "Provides financial assistance to meritorious students from minority/low-income families.",
+    "description_hi": "अल्पसंख्यक/कम आय वाले परिवारों के मेधावी छात्रों को वित्तीय सहायता प्रदान करता है।",
+    "eligibility_parameters": {
+      "is_student": true,
+      "max_family_income": 250000
+    },
+    "documents_required_en": ["Aadhaar Card", "Income Certificate", "Caste Certificate (if applicable)", "Previous Year Marksheet", "Bank Passbook"],
+    "documents_required_hi": ["आधार कार्ड", "आय प्रमाण पत्र", "जाति प्रमाण पत्र (यदि लागू हो)", "पिछले वर्ष की मार्कशीट", "बैंक पासबुक"]
+  },
+  {
+    "scheme_id": "SCH010",
+    "name_en": "Kisan Credit Card (KCC)",
+    "name_hi": "किसान क्रेडिट कार्ड (KCC)",
+    "description_en": "Provides farmers with timely access to credit for agricultural and allied activities.",
+    "description_hi": "किसानों को कृषि और संबद्ध गतिविधियों के लिए समय पर ऋण प्रदान करता है।",
+    "eligibility_parameters": {
+      "is_farmer_or_tenant": true
+    },
+    "documents_required_en": ["Aadhaar Card", "PAN Card", "Land holding documents", "Passport Size Photo"],
+    "documents_required_hi": ["आधार कार्ड", "पैन कार्ड", "भूमि जोत के दस्तावेज", "पासपोर्ट साइज फोटो"]
+  }
+]
